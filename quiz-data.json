@@ -1,0 +1,389 @@
+{
+  "meta": {
+    "project": "Claire Hart quiz funnel",
+    "language": "en",
+    "targetAudience": "women 40+",
+    "updated": "2026-06-21"
+  },
+  "products": {
+    "gentle": {
+      "image": "./assets/gentle-system.png",
+      "url": "https://claireharts.gumroad.com/l/mkcph",
+      "title": "The Gentle Movement System for Women 40+",
+      "description": "A 7-day beginner program + 3 lifelong routines. 7–15 minutes a day. No gym. No jumping."
+    },
+    "knees": {
+      "image": "./assets/bulletproof-knees.png",
+      "url": "https://claireharts.gumroad.com/l/strongknees",
+      "title": "Bulletproof Knees",
+      "description": "Simple daily movements designed with guidance from a professional knee physiotherapist to help support stronger, more stable knees and relieve existing pain — in just minutes a day at home."
+    }
+  },
+  "result": {
+    "headline": "Your personal plan is ready",
+    "kicker": "Your personal plan is ready",
+    "recommendationCopy": "I think this is what you need.",
+    "primaryCta": "Start my program",
+    "alternateKicker": "You can also choose",
+    "alternateCta": "Choose this instead",
+    "scoringRule": "Recommend Bulletproof Knees when 2 or more selected answers have product = knees. Otherwise recommend The Gentle Movement System for Women 40+.",
+    "goalSummaryFallback": "Based on your answers, it looks like you want a starting point that fits your body today.",
+    "goalSummaries": {
+      "move-more": "Based on your answers, it looks like you want to move more without exhausting yourself.",
+      "joint-comfort": "Based on your answers, it looks like you want a gentler way to move when your joints feel sensitive.",
+      "weight": "Based on your answers, feeling lighter in your body is part of what matters to you.",
+      "energy": "Based on your answers, you want more energy during the day.",
+      "posture": "Based on your answers, feeling more upright is one of your main goals.",
+      "steady-confidence": "Based on your answers, you want movement to feel steady and confidence-building."
+    },
+    "timeSummaries": {
+      "depends": "You selected that it depends on the day, so your plan should stay flexible.",
+      "default": "You selected {time} a day, so your plan should feel small enough to actually begin."
+    }
+  },
+  "questions": [
+    {
+      "section": "About You",
+      "title": "How old are you?",
+      "name": "age",
+      "answers": [
+        {
+          "label": "40–49",
+          "value": "40-49",
+          "product": "gentle",
+          "art": "age40"
+        },
+        {
+          "label": "50–59",
+          "value": "50-59",
+          "product": "gentle",
+          "art": "age50"
+        },
+        {
+          "label": "60–69",
+          "value": "60-69",
+          "product": "gentle",
+          "art": "age60"
+        },
+        {
+          "label": "70+",
+          "value": "70+",
+          "product": "gentle",
+          "art": "age70"
+        }
+      ]
+    },
+    {
+      "section": "Right Now",
+      "title": "Which sounds most like you right now?",
+      "name": "current",
+      "noteInput": {
+        "label": "Write your answer in your own words.",
+        "placeholder": "For example: I feel unsure on stairs, or I feel stiff when I wake up.",
+        "value": "own-words",
+        "product": "gentle",
+        "art": "personalPlan"
+      },
+      "answers": [
+        {
+          "label": "I sometimes feel dizzy or unsteady",
+          "value": "unsteady",
+          "product": "gentle",
+          "art": "unsteady",
+          "summary": "You shared that you sometimes feel dizzy or unsteady."
+        },
+        {
+          "label": "My knees, back, or joints hurt",
+          "value": "joints",
+          "product": "knees",
+          "art": "joints",
+          "summary": "You shared that your knees, back, or joints can bother you."
+        },
+        {
+          "label": "I don’t move as much as I want to",
+          "value": "low-movement",
+          "product": "gentle",
+          "art": "lowMovement",
+          "summary": "You also said you don’t move as much as you’d like to."
+        },
+        {
+          "label": "I want to lose extra weight",
+          "value": "weight",
+          "product": "gentle",
+          "art": "lighterBody",
+          "summary": "You mentioned that feeling lighter in your body is important for you."
+        }
+      ]
+    },
+    {
+      "section": "Goals",
+      "title": "What do you want to improve in your life?",
+      "name": "goal",
+      "noteInput": {
+        "label": "Add your own goal here too.",
+        "placeholder": "For example: I want to walk longer without feeling tired.",
+        "value": "own-goal",
+        "product": "gentle",
+        "art": "personalPlan"
+      },
+      "answers": [
+        {
+          "label": "I want to move more without getting tired so fast",
+          "value": "move-more",
+          "product": "gentle",
+          "art": "moveMore",
+          "summary": "It looks like you want to move more without exhausting yourself."
+        },
+        {
+          "label": "I want to reduce joint discomfort",
+          "value": "joint-comfort",
+          "product": "knees",
+          "art": "jointComfort",
+          "summary": "You selected joint discomfort as something you’d like to feel less limited by."
+        },
+        {
+          "label": "I want to lose extra weight",
+          "value": "weight",
+          "product": "gentle",
+          "art": "lighterBody",
+          "summary": "You mentioned that feeling lighter in your body matters to you."
+        },
+        {
+          "label": "I want more energy during the day",
+          "value": "energy",
+          "product": "gentle",
+          "art": "energy",
+          "summary": "And you want to have more energy during the day."
+        },
+        {
+          "label": "I want to improve my posture and feel more upright",
+          "value": "posture",
+          "product": "gentle",
+          "art": "posture",
+          "summary": "You also want to feel more upright in your posture."
+        },
+        {
+          "label": "I want to feel steady and confident again",
+          "value": "steady-confidence",
+          "product": "gentle",
+          "art": "confidence",
+          "summary": "You want movement to feel steady and confidence-building."
+        }
+      ]
+    },
+    {
+      "section": "What Gets In The Way",
+      "title": "What usually stops you from moving more?",
+      "name": "blocker",
+      "answers": [
+        {
+          "label": "I feel tired before I even start",
+          "value": "tired",
+          "product": "gentle",
+          "art": "tired",
+          "summary": "You selected tiredness as one of the things that gets in the way."
+        },
+        {
+          "label": "I worry that exercise will hurt my knees or back",
+          "value": "worry-hurt",
+          "product": "knees",
+          "art": "worryHurt",
+          "summary": "You said you worry that exercise could bother your knees or back."
+        },
+        {
+          "label": "I don’t have enough time",
+          "value": "time",
+          "product": "gentle",
+          "art": "shortTime",
+          "summary": "Time is part of the challenge, so the plan should stay short."
+        },
+        {
+          "label": "I start, but I can’t stay consistent",
+          "value": "consistency",
+          "product": "gentle",
+          "art": "consistentRoutine",
+          "summary": "Consistency has been hard, which is why a simple routine matters."
+        },
+        {
+          "label": "I don’t know what exercises are safe for me",
+          "value": "safe",
+          "product": "knees",
+          "art": "helpChoosing",
+          "summary": "You selected safety as something you want to feel clearer about."
+        },
+        {
+          "label": "I lose motivation quickly",
+          "value": "motivation",
+          "product": "gentle",
+          "art": "routineProud",
+          "summary": "You also want something that feels easy enough to come back to."
+        }
+      ]
+    },
+    {
+      "section": "Time",
+      "title": "How much time can you realistically give yourself per day?",
+      "name": "time",
+      "answers": [
+        {
+          "label": "7 minutes",
+          "value": "7",
+          "product": "gentle",
+          "art": "shortTime"
+        },
+        {
+          "label": "10 minutes",
+          "value": "10",
+          "product": "gentle",
+          "art": "shortTime"
+        },
+        {
+          "label": "15 minutes",
+          "value": "15",
+          "product": "gentle",
+          "art": "consistentRoutine"
+        },
+        {
+          "label": "20 minutes",
+          "value": "20",
+          "product": "gentle",
+          "art": "consistentRoutine"
+        },
+        {
+          "label": "I’m not sure yet",
+          "value": "unsure",
+          "product": "gentle",
+          "art": "helpChoosing"
+        },
+        {
+          "label": "It depends on the day",
+          "value": "depends",
+          "product": "gentle",
+          "art": "personalPlan"
+        }
+      ]
+    },
+    {
+      "section": "Movement Style",
+      "title": "What type of movement feels best for you?",
+      "name": "movement",
+      "answers": [
+        {
+          "label": "Slow standing exercises",
+          "value": "standing",
+          "product": "gentle",
+          "art": "standingExercise"
+        },
+        {
+          "label": "Chair-friendly exercises",
+          "value": "chair",
+          "product": "gentle",
+          "art": "chairFriendly"
+        },
+        {
+          "label": "Gentle stretching",
+          "value": "stretching",
+          "product": "gentle",
+          "art": "gentleStretching"
+        },
+        {
+          "label": "Light strength exercises",
+          "value": "strength",
+          "product": "gentle",
+          "art": "lightStrength"
+        },
+        {
+          "label": "I need help choosing",
+          "value": "help",
+          "product": "gentle",
+          "art": "helpChoosing"
+        },
+        {
+          "label": "A gentle mix of everything",
+          "value": "mix",
+          "product": "gentle",
+          "art": "personalPlan"
+        }
+      ]
+    },
+    {
+      "section": "4 Weeks From Now",
+      "title": "What would make you feel proud in 4 weeks?",
+      "name": "proud",
+      "answers": [
+        {
+          "label": "Walking more easily",
+          "value": "walking",
+          "product": "gentle",
+          "art": "walkingEasily",
+          "summary": "In four weeks, walking more easily would feel like a meaningful win."
+        },
+        {
+          "label": "Feeling less stiff in the morning",
+          "value": "less-stiff",
+          "product": "gentle",
+          "art": "lessStiff",
+          "summary": "Feeling less stiff in the morning would make a real difference for you."
+        },
+        {
+          "label": "Having more energy",
+          "value": "energy",
+          "product": "gentle",
+          "art": "energy",
+          "summary": "More energy is one of the changes you’d like to feel."
+        },
+        {
+          "label": "Feeling lighter in my body",
+          "value": "lighter",
+          "product": "gentle",
+          "art": "lighterProud",
+          "summary": "You want to feel lighter in your body, not pushed or punished."
+        },
+        {
+          "label": "Building a routine I can actually keep",
+          "value": "routine",
+          "product": "gentle",
+          "art": "routineProud",
+          "summary": "You want a routine that feels realistic enough to keep."
+        },
+        {
+          "label": "Feeling more confident in daily movement",
+          "value": "confidence",
+          "product": "gentle",
+          "art": "confidence",
+          "summary": "You want everyday movement to feel more confident again."
+        }
+      ]
+    }
+  ],
+  "imageMap": {
+    "age40": "age-40.png",
+    "age50": "age-50.png",
+    "age60": "age-60.png",
+    "age70": "age-70.png",
+    "unsteady": "unsteady.png",
+    "joints": "joints.png",
+    "lowMovement": "low-movement.png",
+    "lighterBody": "lighter-body.png",
+    "moveMore": "move-more.png",
+    "jointComfort": "joint-comfort.png",
+    "energy": "energy.png",
+    "posture": "posture.png",
+    "tired": "tired.png",
+    "worryHurt": "worry-hurt.png",
+    "shortTime": "short-time.png",
+    "consistentRoutine": "consistent-routine.png",
+    "standingExercise": "standing-exercise.png",
+    "chairFriendly": "chair-friendly.png",
+    "gentleStretching": "gentle-stretching.png",
+    "lightStrength": "light-strength.png",
+    "helpChoosing": "help-choosing.png",
+    "walkingEasily": "walking-easily.png",
+    "lessStiff": "less-stiff.png",
+    "lighterProud": "lighter-proud.png",
+    "routineProud": "routine-proud.png",
+    "confidence": "confidence.png",
+    "personalPlan": "personal-plan.png"
+  },
+  "assetsBase": "./assets/quiz-art-v4/"
+}

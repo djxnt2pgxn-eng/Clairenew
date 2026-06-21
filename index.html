@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#e7f3e9" />
+    <title>Find your gentle way back to movement</title>
+    <meta
+      name="description"
+      content="A short, gentle quiz for women 40+ who want to feel stronger, lighter, and more confident in everyday movement."
+    />
+    <meta property="og:title" content="Find your gentle way back to movement" />
+    <meta
+      property="og:description"
+      content="Answer a few quick questions and find a gentle starting point for your body."
+    />
+    <meta property="og:image" content="./assets/gentle-system.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="quiz-app" aria-live="polite">
+      <header class="quiz-topbar">
+        <button id="back-button" class="back-button" type="button" aria-label="Back">‹</button>
+        <div>
+          <p id="section-label"></p>
+          <div class="progress-track" aria-hidden="true">
+            <span id="progress-fill"></span>
+          </div>
+        </div>
+      </header>
+
+      <section id="screen" class="screen"></section>
+    </main>
+
+    <template id="intro-template">
+      <section class="intro-screen">
+        <div class="tiny-check">✓</div>
+        <h1>Find your gentle way back to movement</h1>
+        <p class="intro-copy">
+          A short quiz for women 40+ who want to feel stronger, lighter, and more confident in everyday movement.
+        </p>
+        <div class="pill">⏱ 2-minute quiz</div>
+        <button class="primary-button" data-action="start" type="button">Start quiz</button>
+      </section>
+    </template>
+
+    <template id="question-template">
+      <section class="question-screen">
+        <h1 id="question-title"></h1>
+        <p id="question-subtitle" class="question-subtitle"></p>
+        <div id="answer-grid" class="answer-grid"></div>
+        <div id="question-note" class="question-note" hidden></div>
+      </section>
+    </template>
+
+    <template id="loading-template">
+      <section class="loading-screen">
+        <div class="pulse-ring">
+          <span>✓</span>
+        </div>
+        <h1>I’m putting together your personal plan based on your answers…</h1>
+        <p>
+          Looking at your movement goals and choosing the gentlest starting point for you.
+        </p>
+        <div class="loading-lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </section>
+    </template>
+
+    <template id="result-template">
+      <section class="result-screen">
+        <p class="result-kicker">Your personal plan is ready</p>
+        <h1>Your personal plan is ready</h1>
+        <div id="result-summary" class="result-summary"></div>
+        <p id="result-copy" class="result-copy"></p>
+        <div class="product-panel recommended-product">
+          <img id="result-image" alt="" />
+          <div>
+            <h2 id="result-product-title"></h2>
+            <p id="result-product-description"></p>
+          </div>
+        </div>
+        <a id="primary-cta" class="primary-button" href="#" target="_blank" rel="noopener">
+          Start my program
+        </a>
+        <div class="alternate-program">
+          <img id="alternate-image" alt="" />
+          <div>
+            <p class="alternate-kicker">You can also choose</p>
+            <h2 id="alternate-title"></h2>
+            <p id="alternate-description"></p>
+          </div>
+          <a id="alternate-cta" class="secondary-button" href="#" target="_blank" rel="noopener">
+            View program
+          </a>
+        </div>
+        <button class="ghost-button" data-action="restart" type="button">Retake the check</button>
+      </section>
+    </template>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
